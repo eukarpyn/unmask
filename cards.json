@@ -112,38 +112,6 @@
     "wildcard": false
   },
   {
-    "id": "L1-015",
-    "source_id": "E-015",
-    "level": "LEVEL ONE",
-    "text_en": "What was your first impression of me on Bumble vs IRL?",
-    "text_pt": "Qual foi sua primeira impressão de mim no Bumble e depois pessoalmente?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-016",
-    "source_id": "E-016",
-    "level": "LEVEL ONE",
-    "text_en": "How would you describe what you think my type is in three words?",
-    "text_pt": "Em três palavras, como você descreveria o tipo de pessoa por quem acha que eu me interesso?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-017",
-    "source_id": "E-017",
-    "level": "LEVEL ONE",
-    "text_en": "What did you think about my first message?",
-    "text_pt": "O que você achou da minha primeira mensagem?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-018",
-    "source_id": "E-018",
-    "level": "LEVEL ONE",
-    "text_en": "Between the two of us, who seems like the better texter? Explain.",
-    "text_pt": "Entre nós dois, quem parece ser melhor de conversa por mensagem? Explique.",
-    "wildcard": false
-  },
-  {
     "id": "L1-019",
     "source_id": "E-019",
     "level": "LEVEL ONE",
@@ -184,14 +152,6 @@
     "wildcard": false
   },
   {
-    "id": "L1-024",
-    "source_id": "E-024",
-    "level": "LEVEL ONE",
-    "text_en": "Finish the sentence: just by looking at you I'd think ...",
-    "text_pt": "Complete a frase: Só de olhar para você, eu diria que...",
-    "wildcard": false
-  },
-  {
     "id": "L1-025",
     "source_id": "E-025",
     "level": "LEVEL ONE",
@@ -205,14 +165,6 @@
     "level": "LEVEL ONE",
     "text_en": "How many speeding tickets do you think I've gotten in my life?",
     "text_pt": "Quantas multas por excesso de velocidade você acha que já levei na vida?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-027",
-    "source_id": "E-027",
-    "level": "LEVEL ONE",
-    "text_en": "Do I seem like someone who would get a name tattooed on myself? Why or why not?",
-    "text_pt": "Eu pareço alguém que tatuaria o nome de outra pessoa? Por que sim ou por que não?",
     "wildcard": false
   },
   {
@@ -256,27 +208,11 @@
     "wildcard": false
   },
   {
-    "id": "L1-033",
-    "source_id": "E-033",
-    "level": "LEVEL ONE",
-    "text_en": "As a child what do you think I wanted to be when I grow up?",
-    "text_pt": "O que você acha que eu queria ser quando crescesse?",
-    "wildcard": false
-  },
-  {
     "id": "L1-034",
     "source_id": "E-034",
     "level": "LEVEL ONE",
     "text_en": "Do I seem like a morning person or a night owl?",
     "text_pt": "Eu pareço ser uma pessoa matutina ou noturna?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-035",
-    "source_id": "E-035",
-    "level": "LEVEL ONE",
-    "text_en": "Do you think I was popular at school? Explain.",
-    "text_pt": "Você acha que eu era popular na escola? Explique.",
     "wildcard": false
   },
   {
@@ -296,22 +232,6 @@
     "wildcard": false
   },
   {
-    "id": "L1-038",
-    "source_id": "E-038",
-    "level": "LEVEL ONE",
-    "text_en": "What do you think I'm most likely to splurge on?",
-    "text_pt": "Com o que você acha que eu mais gosto de gastar dinheiro?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-039",
-    "source_id": "E-039",
-    "level": "LEVEL ONE",
-    "text_en": "How many speeding tickets you think I've gotten in my life?",
-    "text_pt": "Quantas multas por excesso de velocidade você acha que já levei na vida?",
-    "wildcard": false
-  },
-  {
     "id": "L1-040",
     "source_id": "E-040",
     "level": "LEVEL ONE",
@@ -325,46 +245,6 @@
     "level": "LEVEL TWO",
     "text_en": "WILDCARD: Questions are an art form. Create your own question.",
     "text_pt": "CARTA CORINGA: Perguntas são uma forma de arte. Crie a sua própria pergunta.",
-    "wildcard": true
-  },
-  {
-    "id": "L1-042",
-    "source_id": "E-042",
-    "level": "LEVEL ONE",
-    "text_en": "Am I someone you typically connect with?",
-    "text_pt": "Eu sou alguém com quem você costuma criar conexão?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-043",
-    "source_id": "E-043",
-    "level": "LEVEL ONE",
-    "text_en": "Do I intimidate you? Why or why not?",
-    "text_pt": "Eu te intimido? Por que sim ou por que não?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-044",
-    "source_id": "E-044",
-    "level": "LEVEL ONE",
-    "text_en": "What's your favorite song lyric that comes to your mind from the top of your head?",
-    "text_pt": "Qual é a primeira letra de música que vier à sua cabeça e que você mais gosta?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-045",
-    "source_id": "E-045",
-    "level": "LEVEL ONE",
-    "text_en": "As a child, what do you think I wanted to be?",
-    "text_pt": "O que você acha que eu queria ser quando era criança?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-046",
-    "source_id": "E-046",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Write down your number one goal for the next month. Compare.",
-    "text_pt": "CARTA CORINGA: Escreva seu principal objetivo para o próximo mês. Depois, comparem.",
     "wildcard": true
   },
   {
@@ -760,134 +640,6 @@
     "wildcard": false
   },
   {
-    "id": "L2-032",
-    "source_id": "O-032",
-    "level": "LEVEL TWO",
-    "text_en": "What dating advice would you give your younger self?",
-    "text_pt": "Que conselho amoroso você daria para sua versão mais jovem?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-033",
-    "source_id": "O-033",
-    "level": "LEVEL TWO",
-    "text_en": "How old do you feel emotionally?",
-    "text_pt": "Quantos anos você sente que tem emocionalmente?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-034",
-    "source_id": "O-034",
-    "level": "LEVEL TWO",
-    "text_en": "Will I find your Ex on your Insta feed? Why or why not?",
-    "text_pt": "Eu encontraria seu ex ou sua ex no seu Instagram? Por que sim ou por que não?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-035",
-    "source_id": "O-035",
-    "level": "LEVEL TWO",
-    "text_en": "What's the most embarrassing thing that happened to you on a date?",
-    "text_pt": "Qual foi a coisa mais constrangedora que já aconteceu com você em um encontro?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-036",
-    "source_id": "O-036",
-    "level": "LEVEL TWO",
-    "text_en": "What could you have done better in previous relationships?",
-    "text_pt": "O que você poderia ter feito melhor nos seus relacionamentos anteriores?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-037",
-    "source_id": "O-037",
-    "level": "LEVEL TWO",
-    "text_en": "Is there an image of yourself you try to project on a first date you wish you could let go of?",
-    "text_pt": "Existe alguma imagem de si mesmo que você tenta passar no primeiro encontro, mas gostaria de deixar para trás?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-038",
-    "source_id": "O-038",
-    "level": "LEVEL TWO",
-    "text_en": "Finish the sentence: Dating is ____________ (both players)",
-    "text_pt": "Complete a frase: Namorar é ____________. (Os dois respondem.)",
-    "wildcard": false
-  },
-  {
-    "id": "L2-039",
-    "source_id": "O-039",
-    "level": "LEVEL TWO",
-    "text_en": "What did the people who raised you teach you about love?",
-    "text_pt": "O que as pessoas que te criaram ensinaram a você sobre o amor?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-040",
-    "source_id": "O-040",
-    "level": "LEVEL TWO",
-    "text_en": "Describe your perfect date.",
-    "text_pt": "Descreva seu encontro perfeito.",
-    "wildcard": false
-  },
-  {
-    "id": "L2-041",
-    "source_id": "O-041",
-    "level": "LEVEL TWO",
-    "text_en": "What has being single taught you about yourself?",
-    "text_pt": "O que estar solteiro ensinou a você sobre si mesmo?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-042",
-    "source_id": "O-042",
-    "level": "LEVEL TWO",
-    "text_en": "What's your least favorite question to be asked on a date? What do you wish you would be asked more?",
-    "text_pt": "Qual é sua pergunta menos favorita de ouvir em um encontro? O que você gostaria que perguntassem mais?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-043",
-    "source_id": "O-043",
-    "level": "LEVEL TWO",
-    "text_en": "What are you passionate about?",
-    "text_pt": "Pelo que você é apaixonado?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-044",
-    "source_id": "O-044",
-    "level": "LEVEL TWO",
-    "text_en": "What are you not currently giving enough time to?",
-    "text_pt": "A que você não está dedicando tempo suficiente neste momento?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-045",
-    "source_id": "O-045",
-    "level": "LEVEL TWO",
-    "text_en": "What about my profile made you swipe right?",
-    "text_pt": "O que havia no meu perfil que fez você curtir meu perfil?",
-    "wildcard": false
-  },
-  {
-    "id": "L2-046",
-    "source_id": "O-046",
-    "level": "LEVEL TWO",
-    "text_en": "WILDCARD: Write down the three most important things to you in a relationship (30 sec) Compare.",
-    "text_pt": "CARTA CORINGA: Escrevam as três coisas mais importantes para vocês em um relacionamento (30 segundos). Depois, comparem.",
-    "wildcard": true
-  },
-  {
-    "id": "L2-047",
-    "source_id": "O-047",
-    "level": "LEVEL TWO",
-    "text_en": "WILDCARD: Write down a dating pet peeve (30 sec). Compare.",
-    "text_pt": "CARTA CORINGA: Escreva algo que te incomoda em encontros amorosos (30 segundos). Depois, comparem.",
-    "wildcard": true
-  },
-  {
     "id": "L2-048",
     "source_id": "O-048",
     "level": "LEVEL TWO",
@@ -1101,14 +853,6 @@
     "level": "LEVEL THREE",
     "text_en": "What do you think our most important similarities are?",
     "text_pt": "Quais você acha que são nossas semelhanças mais importantes?",
-    "wildcard": false
-  },
-  {
-    "id": "L3-006",
-    "source_id": "E-006",
-    "level": "LEVEL THREE",
-    "text_en": "What do you think is one thing I could do that would drastically improve my life?",
-    "text_pt": "Qual é uma coisa que você acha que eu poderia fazer para melhorar muito minha vida?",
     "wildcard": false
   },
   {
@@ -1328,14 +1072,6 @@
     "wildcard": false
   },
   {
-    "id": "L3-034",
-    "source_id": "E-034",
-    "level": "LEVEL THREE",
-    "text_en": "What do you think my defining characteristic is?",
-    "text_pt": "Qual você acha que é minha característica mais marcante?",
-    "wildcard": false
-  },
-  {
     "id": "L3-035",
     "source_id": "E-035",
     "level": "LEVEL THREE",
@@ -1350,54 +1086,6 @@
     "text_en": "What answer of mine made you light up?",
     "text_pt": "Qual resposta minha fez seus olhos brilharem?",
     "wildcard": false
-  },
-  {
-    "id": "L3-037",
-    "source_id": "E-037",
-    "level": "LEVEL THREE",
-    "text_en": "What's the most attractive quality about me that isn't physical?",
-    "text_pt": "Qual é minha qualidade mais atraente que não tem a ver com aparência física?",
-    "wildcard": false
-  },
-  {
-    "id": "L3-038",
-    "source_id": "E-038",
-    "level": "LEVEL THREE",
-    "text_en": "WILDCARD: Based on what you learned re-write each other's dating app bios. (30 sec)",
-    "text_pt": "CARTA CORINGA: Com base no que descobriram um sobre o outro, reescrevam a bio de aplicativo de namoro um do outro. (30 segundos)",
-    "wildcard": true
-  },
-  {
-    "id": "L3-039",
-    "source_id": "E-039",
-    "level": "LEVEL THREE",
-    "text_en": "Am I like you expected me to be?",
-    "text_pt": "Eu sou como você esperava que fosse?",
-    "wildcard": false
-  },
-  {
-    "id": "L3-040",
-    "source_id": "E-040",
-    "level": "LEVEL THREE",
-    "text_en": "What do you admire most about me?",
-    "text_pt": "O que você mais admira em mim?",
-    "wildcard": false
-  },
-  {
-    "id": "L3-041",
-    "source_id": "E-041",
-    "level": "LEVEL THREE",
-    "text_en": "How would you describe me to a stranger?",
-    "text_pt": "Como você me descreveria para uma pessoa desconhecida?",
-    "wildcard": false
-  },
-  {
-    "id": "L3-042",
-    "source_id": "E-042",
-    "level": "LEVEL THREE",
-    "text_en": "WILDCARD: Draw your favorite memory with me. Compare.",
-    "text_pt": "CARTA CORINGA: Desenhe sua lembrança favorita comigo. Depois, comparem.",
-    "wildcard": true
   },
   {
     "id": "L3-043",
