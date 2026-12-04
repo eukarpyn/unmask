@@ -1195,9 +1195,9 @@
     "id": "L3-017",
     "source_id": "E-017",
     "level": "LEVEL THREE",
-    "text_en": "Admit something.",
-    "text_pt": "Admita alguma coisa.",
-    "wildcard": false
+    "text_en": "WILDCARD: Admit something.",
+    "text_pt": "CARTA CORINGA: Admita algo.",
+    "wildcard": true
   },
   {
     "id": "L3-018",
@@ -1211,17 +1211,17 @@
     "id": "L3-019",
     "source_id": "E-019",
     "level": "LEVEL THREE",
-    "text_en": "How does one earn your vulnerability?",
-    "text_pt": "O que alguém precisa fazer para conquistar sua vulnerabilidade e confiança?",
+    "text_en": "How does one earn your vulnerability? Have I earned it? How can I earn more?",
+    "text_pt": "Como alguém conquista a sua vulnerabilidade? Eu já conquistei? Como posso conquistar mais?",
     "wildcard": false
   },
   {
     "id": "L3-020",
     "source_id": "E-020",
     "level": "LEVEL THREE",
-    "text_en": "Dare your partner to do something out of their comfort zone next week.",
-    "text_pt": "Desafie a outra pessoa a fazer algo fora da zona de conforto dela na próxima semana.",
-    "wildcard": false
+    "text_en": "WILDCARD: Dare your partner to do something outside of their comfort zone in the next week. (Both players)",
+    "text_pt": "CARTA CORINGA: Desafie o seu par a fazer algo fora da zona de conforto dele na próxima semana. (Os dois jogadores)",
+    "wildcard": true
   },
   {
     "id": "L3-021",
@@ -1397,6 +1397,134 @@
     "level": "LEVEL THREE",
     "text_en": "WILDCARD: Draw your favorite memory with me. Compare.",
     "text_pt": "CARTA CORINGA: Desenhe sua lembrança favorita comigo. Depois, comparem.",
+    "wildcard": true
+  },
+  {
+    "id": "L3-043",
+    "source_id": "N-043",
+    "level": "LEVEL THREE",
+    "text_en": "If you could prescribe me one thing to do for the rest of this month, what would it be and why?",
+    "text_pt": "Se você pudesse me receitar uma única coisa para fazer pelo resto deste mês, o que seria e por quê?",
+    "wildcard": false
+  },
+  {
+    "id": "L3-044",
+    "source_id": "N-044",
+    "level": "LEVEL THREE",
+    "text_en": "When in this game did you feel most connected to me?",
+    "text_pt": "Em que momento deste jogo você se sentiu mais conectado a mim?",
+    "wildcard": false
+  },
+  {
+    "id": "L3-045",
+    "source_id": "N-045",
+    "level": "LEVEL THREE",
+    "text_en": "In one word, how would you describe our conversation?",
+    "text_pt": "Em uma palavra, como você descreveria a nossa conversa?",
+    "wildcard": false
+  },
+  {
+    "id": "L3-046",
+    "source_id": "N-046",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Create your own question. Make it count.",
+    "text_pt": "CARTA CORINGA: Crie a sua própria pergunta. Faça valer a pena.",
+    "wildcard": true
+  },
+  {
+    "id": "L3-047",
+    "source_id": "N-047",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Give your partner a hug. Not the crappy kind. A warm fluffy one.",
+    "text_pt": "CARTA CORINGA: Dê um abraço no seu par. Não aquele meia-boca. Um abraço quentinho e fofo.",
+    "wildcard": true
+  },
+  {
+    "id": "L3-048",
+    "source_id": "N-048",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Both players share something you're most grateful for in this current moment.",
+    "text_pt": "CARTA CORINGA: Os dois compartilham algo pelo qual são mais gratos neste momento.",
+    "wildcard": true
+  },
+  {
+    "id": "L3-049",
+    "source_id": "N-049",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Write a song about your partner. (30 seconds) Then sing it out loud. Get into it! (Both players)",
+    "text_pt": "CARTA CORINGA: Escreva uma música sobre o seu par. (30 segundos) Depois, cante em voz alta. Entre no clima! (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L3-050",
+    "source_id": "N-050",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Write down one thing you want to let go of this year. Read out loud, then rip up together. (Both players)",
+    "text_pt": "CARTA CORINGA: Escreva uma coisa que você quer deixar para trás este ano. Leia em voz alta e depois rasguem juntos. (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L3-051",
+    "source_id": "N-051",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Scroll through each other's Instagrams. Find the picture you feel best represents your partner's essence and comment why you chose that image.",
+    "text_pt": "CARTA CORINGA: Passem pelo Instagram um do outro. Encontrem a foto que melhor representa a essência do seu par e comentem por que escolheram essa imagem.",
+    "wildcard": true
+  },
+  {
+    "id": "L3-052",
+    "source_id": "N-052",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Give each other nicknames!",
+    "text_pt": "CARTA CORINGA: Deem apelidos um ao outro!",
+    "wildcard": true
+  },
+  {
+    "id": "L3-053",
+    "source_id": "N-053",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Play a round of rock, paper, scissors. Winner can ask their partner anything. Loser must answer.",
+    "text_pt": "CARTA CORINGA: Joguem uma rodada de pedra, papel e tesoura. Quem ganhar pode perguntar qualquer coisa ao outro. Quem perder precisa responder.",
+    "wildcard": true
+  },
+  {
+    "id": "L3-054",
+    "source_id": "N-054",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Both players write a note to your younger selves. (1 minute) Option to compare.",
+    "text_pt": "CARTA CORINGA: Os dois escrevem um bilhete para o seu eu mais jovem. (1 minuto) Se quiserem, comparem.",
+    "wildcard": true
+  },
+  {
+    "id": "L3-055",
+    "source_id": "N-055",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Give your partner a compliment you don't think they hear enough.",
+    "text_pt": "CARTA CORINGA: Faça ao seu par um elogio que você acha que ele não ouve o suficiente.",
+    "wildcard": true
+  },
+  {
+    "id": "L3-056",
+    "source_id": "N-056",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Swap a song suggestion your partner may enjoy. (Both players)",
+    "text_pt": "CARTA CORINGA: Troquem uma sugestão de música que o seu par possa curtir. (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L3-057",
+    "source_id": "N-057",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Write down a goal for this year. Fold & exchange. Hold each other accountable. (Both players)",
+    "text_pt": "CARTA CORINGA: Escreva uma meta para este ano. Dobre e troque com o seu par. Cobrem um ao outro. (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L3-058",
+    "source_id": "N-058",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Take a selfie together.",
+    "text_pt": "CARTA CORINGA: Tirem uma selfie juntos.",
     "wildcard": true
   }
 ]
