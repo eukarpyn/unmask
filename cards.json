@@ -322,9 +322,9 @@
   {
     "id": "L1-041",
     "source_id": "E-041",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Create your own question.",
-    "text_pt": "CARTA CORINGA: Crie sua própria pergunta.",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Questions are an art form. Create your own question.",
+    "text_pt": "CARTA CORINGA: Perguntas são uma forma de arte. Crie a sua própria pergunta.",
     "wildcard": true
   },
   {
@@ -893,6 +893,174 @@
     "level": "LEVEL TWO",
     "text_en": "WILDCARD: Draw your current mood. Compare.",
     "text_pt": "CARTA CORINGA: Desenhe como está seu humor agora. Depois, comparem.",
+    "wildcard": true
+  },
+  {
+    "id": "L2-049",
+    "source_id": "N-049",
+    "level": "LEVEL TWO",
+    "text_en": "What's been the best compliment a stranger has ever given you?",
+    "text_pt": "Qual foi o melhor elogio que um desconhecido já te fez?",
+    "wildcard": false
+  },
+  {
+    "id": "L2-050",
+    "source_id": "N-050",
+    "level": "LEVEL TWO",
+    "text_en": "What is a compliment you wish you received more frequently?",
+    "text_pt": "Qual elogio você gostaria de receber com mais frequência?",
+    "wildcard": false
+  },
+  {
+    "id": "L2-051",
+    "source_id": "N-051",
+    "level": "LEVEL TWO",
+    "text_en": "What is something you wouldn't want to change about yourself?",
+    "text_pt": "O que você não gostaria de mudar em você?",
+    "wildcard": false
+  },
+  {
+    "id": "L2-052",
+    "source_id": "N-052",
+    "level": "LEVEL TWO",
+    "text_en": "If you have, when was the moment you realized you weren't invincible?",
+    "text_pt": "Se já aconteceu, quando foi o momento em que você percebeu que não era invencível?",
+    "wildcard": false
+  },
+  {
+    "id": "L2-053",
+    "source_id": "N-053",
+    "level": "LEVEL TWO",
+    "text_en": "What are you still trying to prove to yourself?",
+    "text_pt": "O que você ainda está tentando provar para si mesmo?",
+    "wildcard": false
+  },
+  {
+    "id": "L2-054",
+    "source_id": "N-054",
+    "level": "LEVEL TWO",
+    "text_en": "What is the last thing you lied to your mother about?",
+    "text_pt": "Qual foi a última coisa sobre a qual você mentiu para a sua mãe?",
+    "wildcard": false
+  },
+  {
+    "id": "L2-055",
+    "source_id": "N-055",
+    "level": "LEVEL TWO",
+    "text_en": "Is there a feeling you miss?",
+    "text_pt": "Tem algum sentimento de que você sente falta?",
+    "wildcard": false
+  },
+  {
+    "id": "L2-056",
+    "source_id": "N-056",
+    "level": "LEVEL TWO",
+    "text_en": "Have you ever told someone I love you but didn't mean it? If so, why?",
+    "text_pt": "Você já disse “eu te amo” para alguém sem sentir de verdade? Se sim, por quê?",
+    "wildcard": false
+  },
+  {
+    "id": "L2-057",
+    "source_id": "N-057",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Both players write the three most important things in life to you. (30 seconds) Compare.",
+    "text_pt": "CARTA CORINGA: Escrevam as três coisas mais importantes da vida para vocês. (30 segundos) Depois, comparem.",
+    "wildcard": true
+  },
+  {
+    "id": "L2-058",
+    "source_id": "N-058",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Swap seats with your partner.",
+    "text_pt": "CARTA CORINGA: Troquem de lugar um com o outro.",
+    "wildcard": true
+  },
+  {
+    "id": "L2-059",
+    "source_id": "N-059",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Show the first photo in your camera roll. Explain.",
+    "text_pt": "CARTA CORINGA: Mostre a primeira foto do rolo da câmera do seu celular. Explique.",
+    "wildcard": true
+  },
+  {
+    "id": "L2-060",
+    "source_id": "N-060",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Admit something.",
+    "text_pt": "CARTA CORINGA: Admita algo.",
+    "wildcard": true
+  },
+  {
+    "id": "L2-061",
+    "source_id": "N-061",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Call someone you admire and tell them why you appreciate them! (Put on speaker phone)",
+    "text_pt": "CARTA CORINGA: Ligue para alguém que você admira e diga por que você valoriza essa pessoa! (No viva-voz)",
+    "wildcard": true
+  },
+  {
+    "id": "L2-062",
+    "source_id": "N-062",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Ask a question you'd be too afraid to ask. Something you wouldn't dare to ask.",
+    "text_pt": "CARTA CORINGA: Faça uma pergunta que você teria medo de fazer. Algo que você não ousaria perguntar.",
+    "wildcard": true
+  },
+  {
+    "id": "L2-063",
+    "source_id": "N-063",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Press shuffle on your music library. Explain the first song that comes up!",
+    "text_pt": "CARTA CORINGA: Coloque sua biblioteca de músicas no modo aleatório. Explique a primeira música que tocar!",
+    "wildcard": true
+  },
+  {
+    "id": "L2-064",
+    "source_id": "N-064",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Sing the chorus of your favorite song of all time. Get into it!",
+    "text_pt": "CARTA CORINGA: Cante o refrão da sua música favorita de todos os tempos. Entre no clima!",
+    "wildcard": true
+  },
+  {
+    "id": "L2-065",
+    "source_id": "N-065",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Both players write an embarrassing fun fact about yourselves. Play a game of rock, paper, scissors. Loser must reveal!",
+    "text_pt": "CARTA CORINGA: Os dois escrevem um fato curioso e constrangedor sobre si mesmos. Joguem pedra, papel e tesoura. Quem perder revela!",
+    "wildcard": true
+  },
+  {
+    "id": "L2-066",
+    "source_id": "N-066",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Create a secret handshake!",
+    "text_pt": "CARTA CORINGA: Criem um aperto de mão secreto!",
+    "wildcard": true
+  },
+  {
+    "id": "L2-067",
+    "source_id": "N-067",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Reminder: Be more interested in understanding others than being understood.",
+    "text_pt": "CARTA CORINGA: Lembrete: tenha mais interesse em entender os outros do que em ser entendido.",
+    "wildcard": true
+  },
+  {
+    "id": "L2-068",
+    "source_id": "N-068",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Think of something you strongly dislike that most people love. On the count of three say it out loud! (Both players)",
+    "text_pt": "CARTA CORINGA: Pense em algo de que você não gosta nada e que a maioria das pessoas ama. Na contagem de três, falem em voz alta! (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L2-069",
+    "source_id": "N-069",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Staring contest. First to blink must reveal a personal problem and ask your partner for advice on how they might handle it.",
+    "text_pt": "CARTA CORINGA: Disputa de encarada. Quem piscar primeiro revela um problema pessoal e pede ao outro um conselho de como lidar com ele.",
     "wildcard": true
   },
   {
