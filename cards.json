@@ -112,6 +112,42 @@
     "wildcard": false
   },
   {
+    "id": "L1-015",
+    "source_id": "E-015",
+    "level": "LEVEL ONE",
+    "text_en": "What was your first impression of me on the app vs IRL?",
+    "text_pt": "Qual foi sua primeira impressão de mim no app e depois pessoalmente?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L1-016",
+    "source_id": "E-016",
+    "level": "LEVEL ONE",
+    "text_en": "How would you describe what you think my type is in three words?",
+    "text_pt": "Em três palavras, como você descreveria o tipo de pessoa por quem acha que eu me interesso?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L1-017",
+    "source_id": "E-017",
+    "level": "LEVEL ONE",
+    "text_en": "What did you think about my first message?",
+    "text_pt": "O que você achou da minha primeira mensagem?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L1-018",
+    "source_id": "E-018",
+    "level": "LEVEL ONE",
+    "text_en": "Between the two of us, who seems like the better texter? Explain.",
+    "text_pt": "Entre nós dois, quem parece ser melhor de conversa por mensagem? Explique.",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
     "id": "L1-019",
     "source_id": "E-019",
     "level": "LEVEL ONE",
@@ -245,6 +281,177 @@
     "level": "LEVEL TWO",
     "text_en": "WILDCARD: Questions are an art form. Create your own question.",
     "text_pt": "CARTA CORINGA: Perguntas são uma forma de arte. Crie a sua própria pergunta.",
+    "wildcard": true
+  },
+  {
+    "id": "L1-042",
+    "source_id": "E-042",
+    "level": "LEVEL ONE",
+    "text_en": "Am I someone you typically connect with?",
+    "text_pt": "Eu sou alguém com quem você costuma criar conexão?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L1-044",
+    "source_id": "E-044",
+    "level": "LEVEL ONE",
+    "text_en": "What's your favorite song lyric that comes to your mind from the top of your head?",
+    "text_pt": "Qual é a primeira letra de música que vier à sua cabeça e que você mais gosta?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L1-046",
+    "source_id": "E-046",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Write down your number one goal for the next month. Compare.",
+    "text_pt": "CARTA CORINGA: Escreva seu principal objetivo para o próximo mês. Depois, comparem.",
+    "wildcard": true,
+    "origin": "unmask"
+  },
+  {
+    "id": "L1-047",
+    "source_id": "N-047",
+    "level": "LEVEL ONE",
+    "text_en": "What does my phone wallpaper tell you about me?",
+    "text_pt": "O que o papel de parede do meu celular diz sobre mim?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-048",
+    "source_id": "N-048",
+    "level": "LEVEL ONE",
+    "text_en": "Do I seem like a cat or dog person?",
+    "text_pt": "Você acha que eu gosto mais de gatos ou cachorros?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-049",
+    "source_id": "N-049",
+    "level": "LEVEL ONE",
+    "text_en": "What character would I play in a movie?",
+    "text_pt": "Que personagem eu interpretaria em um filme?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-050",
+    "source_id": "N-050",
+    "level": "LEVEL ONE",
+    "text_en": "Who do you think my celebrity crush is?",
+    "text_pt": "Quem você acha que é o meu crush famoso?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-051",
+    "source_id": "N-051",
+    "level": "LEVEL ONE",
+    "text_en": "How likely am I to go camping? How high maintenance is my set up?",
+    "text_pt": "Qual a chance de eu topar acampar? Quão cheio de frescura é o meu equipamento?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-052",
+    "source_id": "N-052",
+    "level": "LEVEL ONE",
+    "text_en": "What is my body language telling you right now?",
+    "text_pt": "O que a minha linguagem corporal está te dizendo agora?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-053",
+    "source_id": "N-053",
+    "level": "LEVEL ONE",
+    "text_en": "What about me is most strange or unfamiliar to you?",
+    "text_pt": "O que em mim é mais estranho ou desconhecido pra você?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-054",
+    "source_id": "N-054",
+    "level": "LEVEL ONE",
+    "text_en": "What do you think my go to karaoke song is?",
+    "text_pt": "Qual você acha que é a minha música de karaokê de sempre?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-055",
+    "source_id": "N-055",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Think of your favorite brand of cereal. On the count of three, say your answers out loud! (Both players)",
+    "text_pt": "CARTA CORINGA: Pensem na sua marca de cereal favorita. Na contagem de três, falem em voz alta! (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L1-056",
+    "source_id": "N-056",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Maintain eye contact for 30 seconds. What did you notice?",
+    "text_pt": "CARTA CORINGA: Mantenham contato visual por 30 segundos. O que você percebeu?",
+    "wildcard": true
+  },
+  {
+    "id": "L1-057",
+    "source_id": "N-057",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Reminder: Let go of your attachment to the outcome.",
+    "text_pt": "CARTA CORINGA: Lembrete: solte o apego ao resultado.",
+    "wildcard": true
+  },
+  {
+    "id": "L1-058",
+    "source_id": "N-058",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Write down something others would never guess about you just by looking at you. (Both players) Compare.",
+    "text_pt": "CARTA CORINGA: Escreva algo que ninguém adivinharia sobre você só de olhar. (Os dois jogadores) Depois, comparem.",
+    "wildcard": true
+  },
+  {
+    "id": "L1-059",
+    "source_id": "N-059",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Think of your favorite childhood TV show of all time. On the count of three, say it out loud! (Both players)",
+    "text_pt": "CARTA CORINGA: Pensem no seu programa de TV favorito da infância. Na contagem de três, falem em voz alta! (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L1-060",
+    "source_id": "N-060",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Draw a portrait of each other to the best of your ability. (1 minute) Then exchange.",
+    "text_pt": "CARTA CORINGA: Desenhem o retrato um do outro da melhor forma que conseguirem. (1 minuto) Depois, troquem.",
+    "wildcard": true
+  },
+  {
+    "id": "L1-061",
+    "source_id": "N-061",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Close your eyes. What color is my shirt?",
+    "text_pt": "CARTA CORINGA: Feche os olhos. Qual é a cor da minha camiseta?",
+    "wildcard": true
+  },
+  {
+    "id": "L1-062",
+    "source_id": "N-062",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Close your eyes. What color are my eyes?",
+    "text_pt": "CARTA CORINGA: Feche os olhos. De que cor são os meus olhos?",
+    "wildcard": true
+  },
+  {
+    "id": "L1-063",
+    "source_id": "N-063",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Rate your dancing skills on a scale of 1-10. On the count of three, say your answers out loud! (Both players)",
+    "text_pt": "CARTA CORINGA: Deem uma nota de 1 a 10 para a sua habilidade de dançar. Na contagem de três, falem as notas em voz alta! (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L1-064",
+    "source_id": "N-064",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Draw a picture together. (30 seconds)",
+    "text_pt": "CARTA CORINGA: Desenhem uma imagem juntos. (30 segundos)",
     "wildcard": true
   },
   {
@@ -448,150 +655,6 @@
     "wildcard": false
   },
   {
-    "id": "L1-047",
-    "source_id": "N-047",
-    "level": "LEVEL ONE",
-    "text_en": "What does my phone wallpaper tell you about me?",
-    "text_pt": "O que o papel de parede do meu celular diz sobre mim?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-048",
-    "source_id": "N-048",
-    "level": "LEVEL ONE",
-    "text_en": "Do I seem like a cat or dog person?",
-    "text_pt": "Você acha que eu gosto mais de gatos ou cachorros?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-049",
-    "source_id": "N-049",
-    "level": "LEVEL ONE",
-    "text_en": "What character would I play in a movie?",
-    "text_pt": "Que personagem eu interpretaria em um filme?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-050",
-    "source_id": "N-050",
-    "level": "LEVEL ONE",
-    "text_en": "Who do you think my celebrity crush is?",
-    "text_pt": "Quem você acha que é o meu crush famoso?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-051",
-    "source_id": "N-051",
-    "level": "LEVEL ONE",
-    "text_en": "How likely am I to go camping? How high maintenance is my set up?",
-    "text_pt": "Qual a chance de eu topar acampar? Quão cheio de frescura é o meu equipamento?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-052",
-    "source_id": "N-052",
-    "level": "LEVEL ONE",
-    "text_en": "What is my body language telling you right now?",
-    "text_pt": "O que a minha linguagem corporal está te dizendo agora?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-053",
-    "source_id": "N-053",
-    "level": "LEVEL ONE",
-    "text_en": "What about me is most strange or unfamiliar to you?",
-    "text_pt": "O que em mim é mais estranho ou desconhecido pra você?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-054",
-    "source_id": "N-054",
-    "level": "LEVEL ONE",
-    "text_en": "What do you think my go to karaoke song is?",
-    "text_pt": "Qual você acha que é a minha música de karaokê de sempre?",
-    "wildcard": false
-  },
-  {
-    "id": "L1-055",
-    "source_id": "N-055",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Think of your favorite brand of cereal. On the count of three, say your answers out loud! (Both players)",
-    "text_pt": "CARTA CORINGA: Pensem na sua marca de cereal favorita. Na contagem de três, falem em voz alta! (Os dois jogadores)",
-    "wildcard": true
-  },
-  {
-    "id": "L1-056",
-    "source_id": "N-056",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Maintain eye contact for 30 seconds. What did you notice?",
-    "text_pt": "CARTA CORINGA: Mantenham contato visual por 30 segundos. O que você percebeu?",
-    "wildcard": true
-  },
-  {
-    "id": "L1-057",
-    "source_id": "N-057",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Reminder: Let go of your attachment to the outcome.",
-    "text_pt": "CARTA CORINGA: Lembrete: solte o apego ao resultado.",
-    "wildcard": true
-  },
-  {
-    "id": "L1-058",
-    "source_id": "N-058",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Write down something others would never guess about you just by looking at you. (Both players) Compare.",
-    "text_pt": "CARTA CORINGA: Escreva algo que ninguém adivinharia sobre você só de olhar. (Os dois jogadores) Depois, comparem.",
-    "wildcard": true
-  },
-  {
-    "id": "L1-059",
-    "source_id": "N-059",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Think of your favorite childhood TV show of all time. On the count of three, say it out loud! (Both players)",
-    "text_pt": "CARTA CORINGA: Pensem no seu programa de TV favorito da infância. Na contagem de três, falem em voz alta! (Os dois jogadores)",
-    "wildcard": true
-  },
-  {
-    "id": "L1-060",
-    "source_id": "N-060",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Draw a portrait of each other to the best of your ability. (1 minute) Then exchange.",
-    "text_pt": "CARTA CORINGA: Desenhem o retrato um do outro da melhor forma que conseguirem. (1 minuto) Depois, troquem.",
-    "wildcard": true
-  },
-  {
-    "id": "L1-061",
-    "source_id": "N-061",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Close your eyes. What color is my shirt?",
-    "text_pt": "CARTA CORINGA: Feche os olhos. Qual é a cor da minha camiseta?",
-    "wildcard": true
-  },
-  {
-    "id": "L1-062",
-    "source_id": "N-062",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Close your eyes. What color are my eyes?",
-    "text_pt": "CARTA CORINGA: Feche os olhos. De que cor são os meus olhos?",
-    "wildcard": true
-  },
-  {
-    "id": "L1-063",
-    "source_id": "N-063",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Rate your dancing skills on a scale of 1-10. On the count of three, say your answers out loud! (Both players)",
-    "text_pt": "CARTA CORINGA: Deem uma nota de 1 a 10 para a sua habilidade de dançar. Na contagem de três, falem as notas em voz alta! (Os dois jogadores)",
-    "wildcard": true
-  },
-  {
-    "id": "L1-064",
-    "source_id": "N-064",
-    "level": "LEVEL ONE",
-    "text_en": "WILDCARD: Draw a picture together. (30 seconds)",
-    "text_pt": "CARTA CORINGA: Desenhem uma imagem juntos. (30 segundos)",
-    "wildcard": true
-  },
-  {
     "id": "L2-026",
     "source_id": "O-026",
     "level": "LEVEL TWO",
@@ -638,6 +701,150 @@
     "text_en": "Describe your perfect day!",
     "text_pt": "Descreva seu dia perfeito!",
     "wildcard": false
+  },
+  {
+    "id": "L2-032",
+    "source_id": "O-032",
+    "level": "LEVEL TWO",
+    "text_en": "What dating advice would you give your younger self?",
+    "text_pt": "Que conselho amoroso você daria para sua versão mais jovem?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-033",
+    "source_id": "O-033",
+    "level": "LEVEL TWO",
+    "text_en": "How old do you feel emotionally?",
+    "text_pt": "Quantos anos você sente que tem emocionalmente?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-034",
+    "source_id": "O-034",
+    "level": "LEVEL TWO",
+    "text_en": "Will I find your Ex on your Insta feed? Why or why not?",
+    "text_pt": "Eu encontraria seu ex ou sua ex no seu Instagram? Por que sim ou por que não?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-035",
+    "source_id": "O-035",
+    "level": "LEVEL TWO",
+    "text_en": "What's the most embarrassing thing that happened to you on a date?",
+    "text_pt": "Qual foi a coisa mais constrangedora que já aconteceu com você em um encontro?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-036",
+    "source_id": "O-036",
+    "level": "LEVEL TWO",
+    "text_en": "What could you have done better in previous relationships?",
+    "text_pt": "O que você poderia ter feito melhor nos seus relacionamentos anteriores?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-037",
+    "source_id": "O-037",
+    "level": "LEVEL TWO",
+    "text_en": "Is there an image of yourself you try to project on a first date you wish you could let go of?",
+    "text_pt": "Existe alguma imagem de si mesmo que você tenta passar no primeiro encontro, mas gostaria de deixar para trás?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-038",
+    "source_id": "O-038",
+    "level": "LEVEL TWO",
+    "text_en": "Finish the sentence: Dating is ____________ (both players)",
+    "text_pt": "Complete a frase: Namorar é ____________. (Os dois respondem.)",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-039",
+    "source_id": "O-039",
+    "level": "LEVEL TWO",
+    "text_en": "What did the people who raised you teach you about love?",
+    "text_pt": "O que as pessoas que te criaram ensinaram a você sobre o amor?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-040",
+    "source_id": "O-040",
+    "level": "LEVEL TWO",
+    "text_en": "Describe your perfect date.",
+    "text_pt": "Descreva seu encontro perfeito.",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-041",
+    "source_id": "O-041",
+    "level": "LEVEL TWO",
+    "text_en": "What has being single taught you about yourself?",
+    "text_pt": "O que estar solteiro ensinou a você sobre si mesmo?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-042",
+    "source_id": "O-042",
+    "level": "LEVEL TWO",
+    "text_en": "What's your least favorite question to be asked on a date? What do you wish you would be asked more?",
+    "text_pt": "Qual é sua pergunta menos favorita de ouvir em um encontro? O que você gostaria que perguntassem mais?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-043",
+    "source_id": "O-043",
+    "level": "LEVEL TWO",
+    "text_en": "What are you passionate about?",
+    "text_pt": "Pelo que você é apaixonado?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-044",
+    "source_id": "O-044",
+    "level": "LEVEL TWO",
+    "text_en": "What are you not currently giving enough time to?",
+    "text_pt": "A que você não está dedicando tempo suficiente neste momento?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-045",
+    "source_id": "O-045",
+    "level": "LEVEL TWO",
+    "text_en": "What about my profile made you swipe right?",
+    "text_pt": "O que havia no meu perfil que fez você curtir meu perfil?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-046",
+    "source_id": "O-046",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Write down the three most important things to you in a relationship (30 sec) Compare.",
+    "text_pt": "CARTA CORINGA: Escrevam as três coisas mais importantes para vocês em um relacionamento (30 segundos). Depois, comparem.",
+    "wildcard": true,
+    "origin": "unmask"
+  },
+  {
+    "id": "L2-047",
+    "source_id": "O-047",
+    "level": "LEVEL TWO",
+    "text_en": "WILDCARD: Write down a dating pet peeve (30 sec). Compare.",
+    "text_pt": "CARTA CORINGA: Escreva algo que te incomoda em encontros amorosos (30 segundos). Depois, comparem.",
+    "wildcard": true,
+    "origin": "unmask"
   },
   {
     "id": "L2-048",
@@ -854,6 +1061,15 @@
     "text_en": "What do you think our most important similarities are?",
     "text_pt": "Quais você acha que são nossas semelhanças mais importantes?",
     "wildcard": false
+  },
+  {
+    "id": "L3-006",
+    "source_id": "E-006",
+    "level": "LEVEL THREE",
+    "text_en": "What do you think is one thing I could do that would drastically improve my life?",
+    "text_pt": "Qual é uma coisa que você acha que eu poderia fazer para melhorar muito minha vida?",
+    "wildcard": false,
+    "origin": "unmask"
   },
   {
     "id": "L3-007",
@@ -1086,6 +1302,42 @@
     "text_en": "What answer of mine made you light up?",
     "text_pt": "Qual resposta minha fez seus olhos brilharem?",
     "wildcard": false
+  },
+  {
+    "id": "L3-037",
+    "source_id": "E-037",
+    "level": "LEVEL THREE",
+    "text_en": "What's the most attractive quality about me that isn't physical?",
+    "text_pt": "Qual é minha qualidade mais atraente que não tem a ver com aparência física?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L3-038",
+    "source_id": "E-038",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Based on what you learned re-write each other's dating app bios. (30 sec)",
+    "text_pt": "CARTA CORINGA: Com base no que descobriram um sobre o outro, reescrevam a bio de aplicativo de namoro um do outro. (30 segundos)",
+    "wildcard": true,
+    "origin": "unmask"
+  },
+  {
+    "id": "L3-039",
+    "source_id": "E-039",
+    "level": "LEVEL THREE",
+    "text_en": "Am I like you expected me to be?",
+    "text_pt": "Eu sou como você esperava que fosse?",
+    "wildcard": false,
+    "origin": "unmask"
+  },
+  {
+    "id": "L3-042",
+    "source_id": "E-042",
+    "level": "LEVEL THREE",
+    "text_en": "WILDCARD: Draw your favorite memory with me. Compare.",
+    "text_pt": "CARTA CORINGA: Desenhe sua lembrança favorita comigo. Depois, comparem.",
+    "wildcard": true,
+    "origin": "unmask"
   },
   {
     "id": "L3-043",
