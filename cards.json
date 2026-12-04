@@ -155,9 +155,9 @@
     "id": "L1-020",
     "source_id": "E-020",
     "level": "LEVEL ONE",
-    "text_en": "Make an assumption about me",
-    "text_pt": "Faça uma suposição sobre mim.",
-    "wildcard": false
+    "text_en": "WILDCARD: Make an assumption about me. (Both players)",
+    "text_pt": "CARTA CORINGA: Faça uma suposição sobre mim. (Os dois jogadores)",
+    "wildcard": true
   },
   {
     "id": "L1-021",
@@ -554,7 +554,7 @@
   {
     "id": "L2-024",
     "source_id": "O-024",
-    "level": "LEVEL TWO",
+    "level": "LEVEL ONE",
     "text_en": "What fast food restaurant do you think I'm most likely to drive through? What's my order?",
     "text_pt": "Em qual rede de fast-food você acha que eu mais provavelmente pararia de carro? O que eu pediria?",
     "wildcard": false
@@ -562,10 +562,154 @@
   {
     "id": "L2-025",
     "source_id": "O-025",
-    "level": "LEVEL TWO",
+    "level": "LEVEL ONE",
     "text_en": "Do you think I intimidate others? Why or why not?",
     "text_pt": "Você acha que eu intimido outras pessoas? Por quê?",
     "wildcard": false
+  },
+  {
+    "id": "L1-047",
+    "source_id": "N-047",
+    "level": "LEVEL ONE",
+    "text_en": "What does my phone wallpaper tell you about me?",
+    "text_pt": "O que o papel de parede do meu celular diz sobre mim?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-048",
+    "source_id": "N-048",
+    "level": "LEVEL ONE",
+    "text_en": "Do I seem like a cat or dog person?",
+    "text_pt": "Você acha que eu gosto mais de gatos ou cachorros?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-049",
+    "source_id": "N-049",
+    "level": "LEVEL ONE",
+    "text_en": "What character would I play in a movie?",
+    "text_pt": "Que personagem eu interpretaria em um filme?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-050",
+    "source_id": "N-050",
+    "level": "LEVEL ONE",
+    "text_en": "Who do you think my celebrity crush is?",
+    "text_pt": "Quem você acha que é o meu crush famoso?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-051",
+    "source_id": "N-051",
+    "level": "LEVEL ONE",
+    "text_en": "How likely am I to go camping? How high maintenance is my set up?",
+    "text_pt": "Qual a chance de eu topar acampar? Quão cheio de frescura é o meu equipamento?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-052",
+    "source_id": "N-052",
+    "level": "LEVEL ONE",
+    "text_en": "What is my body language telling you right now?",
+    "text_pt": "O que a minha linguagem corporal está te dizendo agora?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-053",
+    "source_id": "N-053",
+    "level": "LEVEL ONE",
+    "text_en": "What about me is most strange or unfamiliar to you?",
+    "text_pt": "O que em mim é mais estranho ou desconhecido pra você?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-054",
+    "source_id": "N-054",
+    "level": "LEVEL ONE",
+    "text_en": "What do you think my go to karaoke song is?",
+    "text_pt": "Qual você acha que é a minha música de karaokê de sempre?",
+    "wildcard": false
+  },
+  {
+    "id": "L1-055",
+    "source_id": "N-055",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Think of your favorite brand of cereal. On the count of three, say your answers out loud! (Both players)",
+    "text_pt": "CARTA CORINGA: Pensem na sua marca de cereal favorita. Na contagem de três, falem em voz alta! (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L1-056",
+    "source_id": "N-056",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Maintain eye contact for 30 seconds. What did you notice?",
+    "text_pt": "CARTA CORINGA: Mantenham contato visual por 30 segundos. O que você percebeu?",
+    "wildcard": true
+  },
+  {
+    "id": "L1-057",
+    "source_id": "N-057",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Reminder: Let go of your attachment to the outcome.",
+    "text_pt": "CARTA CORINGA: Lembrete: solte o apego ao resultado.",
+    "wildcard": true
+  },
+  {
+    "id": "L1-058",
+    "source_id": "N-058",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Write down something others would never guess about you just by looking at you. (Both players) Compare.",
+    "text_pt": "CARTA CORINGA: Escreva algo que ninguém adivinharia sobre você só de olhar. (Os dois jogadores) Depois, comparem.",
+    "wildcard": true
+  },
+  {
+    "id": "L1-059",
+    "source_id": "N-059",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Think of your favorite childhood TV show of all time. On the count of three, say it out loud! (Both players)",
+    "text_pt": "CARTA CORINGA: Pensem no seu programa de TV favorito da infância. Na contagem de três, falem em voz alta! (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L1-060",
+    "source_id": "N-060",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Draw a portrait of each other to the best of your ability. (1 minute) Then exchange.",
+    "text_pt": "CARTA CORINGA: Desenhem o retrato um do outro da melhor forma que conseguirem. (1 minuto) Depois, troquem.",
+    "wildcard": true
+  },
+  {
+    "id": "L1-061",
+    "source_id": "N-061",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Close your eyes. What color is my shirt?",
+    "text_pt": "CARTA CORINGA: Feche os olhos. Qual é a cor da minha camiseta?",
+    "wildcard": true
+  },
+  {
+    "id": "L1-062",
+    "source_id": "N-062",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Close your eyes. What color are my eyes?",
+    "text_pt": "CARTA CORINGA: Feche os olhos. De que cor são os meus olhos?",
+    "wildcard": true
+  },
+  {
+    "id": "L1-063",
+    "source_id": "N-063",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Rate your dancing skills on a scale of 1-10. On the count of three, say your answers out loud! (Both players)",
+    "text_pt": "CARTA CORINGA: Deem uma nota de 1 a 10 para a sua habilidade de dançar. Na contagem de três, falem as notas em voz alta! (Os dois jogadores)",
+    "wildcard": true
+  },
+  {
+    "id": "L1-064",
+    "source_id": "N-064",
+    "level": "LEVEL ONE",
+    "text_en": "WILDCARD: Draw a picture together. (30 seconds)",
+    "text_pt": "CARTA CORINGA: Desenhem uma imagem juntos. (30 segundos)",
+    "wildcard": true
   },
   {
     "id": "L2-026",
